@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" role="img" aria-labelledby="title desc">
+<title id="title">Ashish Singh — AI and ML student, developer, product builder</title><desc id="desc">Minimal blue developer portfolio banner with AS monogram and network-inspired details.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1f5fa"/><stop offset="1" stop-color="#e1edf8"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9ebedc" stroke-opacity=".30"/></pattern><linearGradient id="mark" x2="1" y2="1"><stop stop-color="#1764a8"/><stop offset="1" stop-color="#2960af"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="338" rx="24" fill="url(#bg)" stroke="#9ebedc" stroke-width="2"/><path d="M720 2H1075Q1098 2 1098 25V315Q1098 338 1075 338H720Z" fill="url(#grid)"/>
+<path d="M785 59L1024 80L1001 270L816 285Z M785 59L1001 270M1024 80L816 285" stroke="#9ebedc" stroke-width="1.5" fill="none"/><g fill="#1764a8"><circle cx="785" cy="59" r="4"/><circle cx="1024" cy="80" r="4"/><circle cx="1001" cy="270" r="4"/><circle cx="816" cy="285" r="4"/></g>
+<rect x="842" y="94" width="144" height="144" rx="30" fill="#ffffff" stroke="#9ebedc" stroke-width="2"/><path d="M868 198L892 133L916 198M877 174H907 M960 136H935Q923 136 923 151Q923 164 938 164H947Q962 164 962 181Q962 196 947 196H922" stroke="url(#mark)" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="54" y="64" font-size="14" letter-spacing="4" font-weight="700" fill="#1764a8">DEVELOPER PORTFOLIO  /  INDIA</text>
+<text x="52" y="142" font-size="66" font-weight="750" fill="#16253a" letter-spacing="-2">Ashish Singh</text>
+<text x="56" y="188" font-size="23" font-weight="600" fill="#1764a8">AI &amp; ML student · Developer · Product builder</text>
+<text x="56" y="227" font-size="20" fill="#425a75">Learn by building. Improve by shipping.</text>
+<path d="M56 258H710" stroke="#9ebedc"/><circle cx="63" cy="286" r="5" fill="#1764a8"/><text x="78" y="292" font-size="15" font-weight="600" fill="#425a75">NIET  /  B.TECH CSE (AI &amp; ML)  /  2025–2029</text>
+</g><rect x="56" y="308" width="78" height="3" rx="1.5" fill="#1764a8"><animate attributeName="opacity" values="1;.55;1" dur="5s" repeatCount="indefinite"/></rect></svg>
